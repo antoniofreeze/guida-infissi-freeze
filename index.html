@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Dal listino al preventivo · Guida interattiva Freeze</title>
+<link rel="stylesheet" href="stile.css"><script defer src="prova.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg viewBox="0 0 32 32" width="31" height="31" aria-hidden="true"><path fill="#f62188" d="M1 1h14v14H1zm17 0h13v14H18zM1 18h14v13H1z"/><path fill="white" d="M18 18h13v13H18z"/></svg>Freeze<span>.</span></div>
+<button id="video" class="light">▷ &nbsp; Video guida</button></div></header>
+<main class="wrap">
+<div class="intro"><div><div class="tag">Guida interattiva &nbsp; / &nbsp; Infissi</div><h1>Dal listino al preventivo<span>.</span></h1>
+<p>Prova i passaggi con un listino di esempio. Le cifre sono fittizie.</p></div><button id="restart">Ricomincia</button></div>
+<nav aria-label="Passaggi"><button data-go="0" aria-current="step">Listino</button><button data-go="1">Configurazione</button><button data-go="2">Preventivo</button></nav>
+<section id="s0">
+<div class="layout"><div class="panel">
+<div class="bar"><h2>Voci di listino</h2><a href="Esempio11.pdf" target="_blank" rel="noopener">Apri PDF</a></div>
+<p>Scegli uno o più articoli. Puoi controllare la pagina da cui provengono i prezzi.</p>
+<div id="items"></div></div>
+<aside><div class="panel dark"><div class="tag">Il tuo esempio</div><h2 id="qty">1 articolo</h2><div id="rows"></div><div class="sum"><small>Prezzo di listino, IVA esclusa</small><strong id="subtotal"></strong></div><button id="next" data-go="1">Configura i prezzi</button></div>
+<details open><summary>Perché una voce è bloccata?</summary><p>Per la finestra Brina il fornitore indica un prezzo, ma mancano le misure. Usarlo potrebbe falsare il totale.</p></details></aside></div>
+</section>
+<section id="s1" hidden>
+<div class="layout"><div class="panel"><div class="tag">Condizioni di esempio</div><h2>Dal costo alla vendita</h2>
+<p>Lo sconto riduce il costo di acquisto. Il margine indica la quota che vuoi trattenere sul prezzo di vendita.</p>
+<div class="columns"><label>Sconto fornitore (%)<input type="number" step="1" min="0" max="90" value="20" id="discount"></label><label>Margine (%)<input type="number" step="1" min="0" max="90" value="30" id="margin"></label></div>
+<p id="bad" role="alert"></p>
+<h3>Logo dimostrativo</h3><div id="choose"><button data-mark="S" aria-pressed="true">Studio S</button><button data-mark="V">Vetri V</button><button data-mark="">Senza logo</button></div>
+<p>Nel programma ogni azienda può caricare il proprio logo. Qui puoi cambiare tra i due esempi.</p></div>
+<aside class="panel dark"><div class="tag">Riepilogo interno</div><div id="calcolo"></div><div class="sum"><small>Vendita, IVA esclusa</small><strong id="sale"></strong></div>
+<button data-go="2" id="show">Vedi il preventivo</button></aside></div>
+</section>
+<section id="s2" hidden>
+<div class="bar tools"><p>Nel PDF di prova compaiono solo gli importi per il cliente.</p><button class="nero" id="print">Stampa o salva PDF</button></div>
+<article class="panel sheet"><div class="bar"><div id="logo"></div><div class="tag">Esempio &nbsp; / &nbsp; Nessun valore commerciale</div></div>
+<h2>Preventivo<span>.</span></h2>
+<div class="bar dest"><b>Cliente di esempio</b><span>Fornitura · IVA esclusa</span></div>
+<div id="quote"></div><div class="bar final"><b>Totale IVA esclusa</b><strong id="total"></strong></div>
+<p>Importi dimostrativi. Escluse posa e consegna.</p></article>
+</section>
+<footer>Freeze Studio · Esercitazione senza acquisti, accessi o salvataggio dei dati. I valori si azzerano quando ricarichi la pagina.</footer>
+</main>
+<dialog id="guide"><div class="bar"><h2>Guida in 40 secondi</h2><button id="close">Chiudi</button></div><video controls playsinline muted preload="none" src="Tutorial11.mp4" aria-label="Guida sottotitolata dal caricamento del listino al PDF"></video>
+<details><summary>Leggi i passaggi</summary><p>Apri il listino di esempio. Controlla che la voce abbia una misura e un prezzo. Aggiungi le voci pronte e imposta sconto e margine. Verifica gli importi e stampa la bozza.</p></details></dialog>
+</body></html>
